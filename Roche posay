@@ -1,0 +1,170 @@
+# 🏥 Sitio Web Dra. Angie Herrera - Asesora Dermatológica
+
+Un sitio web moderno, rápido y elegante para la consulta dermatológica de la Dra. Angie Herrera.
+
+## ✨ Características
+
+- **Diseño Moderno**: Interfaz elegante y profesional
+- **Totalmente Responsivo**: Se adapta a todos los dispositivos
+- **Rápido y Liviano**: Optimizado para máximo rendimiento
+- **Animaciones Suaves**: Transiciones elegantes y efectos visuales
+- **Chat Integrado**: Iframe de Chatbase para consultas en línea
+- **SEO Optimizado**: Estructura semántica y meta tags
+
+## 🚀 Tecnologías Utilizadas
+
+- **HTML5**: Estructura semántica moderna
+- **CSS3**: Estilos avanzados con Flexbox y Grid
+- **JavaScript ES6+**: Funcionalidades interactivas
+- **Font Awesome**: Iconos profesionales
+- **Google Fonts**: Tipografía Poppins
+
+## 📁 Estructura de Archivos
+
+```
+yenny/
+├── index.html          # Página principal
+├── styles.css          # Estilos CSS
+├── script.js           # Funcionalidades JavaScript
+└── README.md           # Este archivo
+```
+
+## 🎨 Secciones del Sitio
+
+1. **Header**: Navegación fija con menú responsive
+2. **Hero**: Sección principal con información de la Dra. Angie
+3. **Experiencia**: Destaca los 10+ años de experiencia
+4. **Productos**: Muestra las marcas dermatológicas (ISDIN, SunStop, Bioderma, La Roche Posay)
+5. **Chat**: Iframe integrado de Chatbase para consultas
+6. **Contacto**: Información de contacto
+7. **Footer**: Pie de página
+
+## 🔧 Personalización
+
+### Cambiar Información Personal
+
+Edita el archivo `index.html` para modificar:
+
+- Nombre y título
+- Información de contacto
+- Descripción de productos
+- Ubicación
+
+### Modificar Colores
+
+En `styles.css`, puedes cambiar la paleta de colores:
+
+```css
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #e74c3c;
+  --accent-color: #f1c40f;
+}
+```
+
+### Agregar Más Productos
+
+Para agregar más marcas dermatológicas, copia este bloque en la sección de productos:
+
+```html
+<div class="brand-card">
+  <div class="brand-logo">
+    <i class="fas fa-[icono]"></i>
+  </div>
+  <h3>NOMBRE DE LA MARCA</h3>
+  <p>Descripción del producto</p>
+  <div class="product-tags">
+    <span>Tag 1</span>
+    <span>Tag 2</span>
+    <span>Tag 3</span>
+  </div>
+</div>
+```
+
+## 📱 Responsive Design
+
+El sitio se adapta automáticamente a:
+
+- **Desktop**: 1200px+
+- **Tablet**: 768px - 1199px
+- **Mobile**: 320px - 767px
+
+## ⚡ Optimizaciones de Rendimiento
+
+- **Lazy Loading**: Carga diferida de imágenes
+- **Debouncing**: Optimización de eventos de scroll
+- **Intersection Observer**: Animaciones eficientes
+- **CSS Transforms**: Animaciones aceleradas por hardware
+- **Minificación**: Código optimizado
+
+## 🌐 Despliegue
+
+### Opción 1: Hosting Estático
+
+1. Sube los archivos a tu servidor web
+2. Asegúrate de que `index.html` sea el archivo principal
+3. Verifica que todos los archivos estén en la misma carpeta
+
+### Opción 2: GitHub Pages
+
+1. Crea un repositorio en GitHub
+2. Sube los archivos
+3. Activa GitHub Pages en la configuración del repositorio
+
+### Opción 3: Netlify/Vercel
+
+1. Conecta tu repositorio de GitHub
+2. El sitio se desplegará automáticamente
+3. Obtendrás una URL personalizada
+
+## 🔒 Seguridad
+
+- **HTTPS**: Recomendado para producción
+- **Content Security Policy**: Configurado para el iframe
+- **XSS Protection**: Headers de seguridad
+
+## 📊 Analytics y SEO
+
+Para agregar Google Analytics, incluye este código antes de `</head>`:
+
+```html
+<!-- Google Analytics -->
+<script
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"
+></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", "GA_MEASUREMENT_ID");
+</script>
+```
+
+## 🎯 Próximas Mejoras
+
+- [ ] Galería de productos con imágenes
+- [ ] Formulario de contacto funcional
+- [ ] Blog de consejos dermatológicos
+- [ ] Sistema de citas en línea
+- [ ] Testimonios de pacientes
+- [ ] Integración con redes sociales
+
+## 📞 Soporte
+
+Para soporte técnico o personalizaciones adicionales, contacta a:
+
+- **Email**: [tu-email@dominio.com]
+- **WhatsApp**: [tu-número]
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT. Puedes usarlo, modificarlo y distribuirlo libremente.
+
+---
+
+**Desarrollado con ❤️ para la Dra. Angie Herrera**
+
+_Asesora Dermatológica con más de 10 años de experiencia_
